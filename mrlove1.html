@@ -1,0 +1,1862 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Rifat ♡ Moriom</title>
+
+<style>
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+    background:
+        linear-gradient(
+            145deg,
+            #fffafd 0%,
+            #fff5f9 45%,
+            #fdf0f5 100%
+        );
+
+    color:#4b2636;
+}
+
+
+/* =====================================================
+   BACKGROUND LIGHT
+===================================================== */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:420px;
+    height:420px;
+
+    top:-180px;
+    left:-150px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(244,114,182,.16),
+            transparent 68%
+        );
+
+    filter:blur(25px);
+
+    pointer-events:none;
+
+    z-index:-5;
+}
+
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    width:360px;
+    height:360px;
+
+    right:-160px;
+    bottom:-150px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(251,191,36,.10),
+            transparent 68%
+        );
+
+    filter:blur(30px);
+
+    pointer-events:none;
+
+    z-index:-5;
+}
+
+
+/* =====================================================
+   FLOATING LOVE
+   SAME
+===================================================== */
+
+.love-field{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:0;
+}
+
+
+.love{
+
+    position:absolute;
+
+    bottom:-35px;
+
+    color:#ec4899;
+
+    opacity:0;
+
+    animation:
+        floatLove linear infinite;
+}
+
+
+.love:nth-child(1){
+    left:6%;
+    font-size:12px;
+    animation-duration:11s;
+}
+
+.love:nth-child(2){
+    left:18%;
+    font-size:20px;
+    animation-duration:14s;
+    animation-delay:3s;
+}
+
+.love:nth-child(3){
+    left:36%;
+    font-size:10px;
+    animation-duration:9s;
+    animation-delay:5s;
+}
+
+.love:nth-child(4){
+    left:53%;
+    font-size:17px;
+    animation-duration:13s;
+    animation-delay:2s;
+}
+
+.love:nth-child(5){
+    left:72%;
+    font-size:11px;
+    animation-duration:10s;
+    animation-delay:6s;
+}
+
+.love:nth-child(6){
+    left:89%;
+    font-size:19px;
+    animation-duration:15s;
+    animation-delay:1s;
+}
+
+
+@keyframes floatLove{
+
+    0%{
+        transform:
+            translateY(0)
+            rotate(0deg)
+            scale(.65);
+        opacity:0;
+    }
+
+    15%{
+        opacity:.30;
+    }
+
+    80%{
+        opacity:.22;
+    }
+
+    100%{
+        transform:
+            translateY(-115vh)
+            rotate(30deg)
+            scale(1.1);
+        opacity:0;
+    }
+}
+
+
+/* =====================================================
+   PAGE
+===================================================== */
+
+.page{
+
+    position:relative;
+
+    z-index:2;
+
+    width:100%;
+
+    max-width:540px;
+
+    margin:auto;
+
+    padding:
+        22px 18px 40px;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero{
+
+    min-height:100svh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    position:relative;
+}
+
+
+/* =====================================================
+   EYEBROW
+===================================================== */
+
+.eyebrow{
+
+    color:#b76a85;
+
+    font-size:8px;
+
+    letter-spacing:3px;
+
+    margin-bottom:25px;
+
+    opacity:0;
+
+    animation:
+        reveal .9s ease .1s forwards;
+}
+
+
+/* =====================================================
+   LOGO STAGE
+===================================================== */
+
+.logo-stage{
+
+    position:relative;
+
+    width:250px;
+    height:250px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin-bottom:28px;
+
+    opacity:0;
+
+    animation:
+        logoStageIn 1.2s
+        cubic-bezier(.16,1,.3,1)
+        .15s forwards;
+}
+
+
+/* =====================================================
+   BIG AURA
+===================================================== */
+
+.logo-stage::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:190px;
+    height:190px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(236,72,153,.25),
+            rgba(244,114,182,.09) 45%,
+            transparent 72%
+        );
+
+    filter:blur(13px);
+
+    animation:
+        logoAura 3s ease-in-out infinite;
+}
+
+
+/* =====================================================
+   OUTER GLOW CIRCLE
+===================================================== */
+
+.logo-stage::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:215px;
+    height:215px;
+
+    border-radius:50%;
+
+    border:
+        1px solid
+        rgba(236,72,153,.09);
+
+    box-shadow:
+        0 0 45px
+        rgba(236,72,153,.09);
+
+    animation:
+        outerPulse 3.8s ease-in-out infinite;
+}
+
+
+/* =====================================================
+   MAIN ORBIT
+===================================================== */
+
+.orbit{
+
+    position:absolute;
+
+    width:225px;
+    height:225px;
+
+    border-radius:50%;
+
+    border:
+        1px solid
+        rgba(236,72,153,.20);
+
+    animation:
+        orbitSpin 12s linear infinite;
+}
+
+
+/* broken orbit */
+
+.orbit::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:72px;
+    height:72px;
+
+    top:-36px;
+    left:76px;
+
+    border-radius:50%;
+
+    background:#fff7fa;
+
+    box-shadow:
+        0 0 25px
+        rgba(255,255,255,.9);
+}
+
+
+/* glowing orbit dot */
+
+.orbit::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:9px;
+    height:9px;
+
+    top:6px;
+    right:22px;
+
+    border-radius:50%;
+
+    background:#ec4899;
+
+    box-shadow:
+        0 0 0 5px
+        rgba(236,72,153,.08),
+        0 0 18px
+        rgba(236,72,153,.65),
+        0 0 30px
+        rgba(236,72,153,.35);
+
+    animation:
+        orbitDot 12s linear infinite;
+}
+
+
+/* =====================================================
+   SECOND ORBIT
+===================================================== */
+
+.orbit-two{
+
+    position:absolute;
+
+    width:192px;
+    height:192px;
+
+    border-radius:50%;
+
+    border:
+        1px dashed
+        rgba(244,114,182,.20);
+
+    animation:
+        orbitReverse 17s linear infinite;
+}
+
+
+/* =====================================================
+   THIRD ORBIT
+===================================================== */
+
+.orbit-three{
+
+    position:absolute;
+
+    width:238px;
+    height:158px;
+
+    border-radius:50%;
+
+    border:
+        1px solid
+        rgba(251,113,133,.13);
+
+    transform:rotate(25deg);
+
+    animation:
+        ellipseOrbit 14s linear infinite;
+}
+
+
+/* =====================================================
+   HEART AROUND LOGO
+===================================================== */
+
+.orbit-heart{
+
+    position:absolute;
+
+    top:15px;
+    left:50%;
+
+    margin-left:-8px;
+
+    color:#ec4899;
+
+    font-size:15px;
+
+    filter:
+        drop-shadow(
+            0 0 8px
+            rgba(236,72,153,.45)
+        );
+
+    animation:
+        orbitHeart 5s ease-in-out infinite;
+}
+
+
+/* =====================================================
+   SPARKLES
+===================================================== */
+
+.spark{
+
+    position:absolute;
+
+    width:5px;
+    height:5px;
+
+    border-radius:50%;
+
+    background:#ec4899;
+
+    box-shadow:
+        0 0 10px
+        rgba(236,72,153,.65);
+
+    animation:
+        sparkle 2.8s ease-in-out infinite;
+}
+
+
+.spark.one{
+    top:25px;
+    left:43px;
+}
+
+.spark.two{
+    top:60px;
+    right:22px;
+    width:4px;
+    height:4px;
+    animation-delay:1s;
+}
+
+.spark.three{
+    bottom:43px;
+    left:27px;
+    width:4px;
+    height:4px;
+    animation-delay:1.7s;
+}
+
+.spark.four{
+    bottom:27px;
+    right:49px;
+    width:6px;
+    height:6px;
+    animation-delay:.7s;
+}
+
+
+/* =====================================================
+   MINI HEARTS
+===================================================== */
+
+.mini-love{
+
+    position:absolute;
+
+    color:#f472b6;
+
+    font-size:12px;
+
+    filter:
+        drop-shadow(
+            0 0 7px
+            rgba(236,72,153,.35)
+        );
+
+    animation:
+        miniLove 3.5s ease-in-out infinite;
+}
+
+
+.mini-love.one{
+    top:40px;
+    left:17px;
+}
+
+.mini-love.two{
+    right:17px;
+    top:93px;
+    font-size:9px;
+    animation-delay:1.1s;
+}
+
+.mini-love.three{
+    left:38px;
+    bottom:27px;
+    font-size:10px;
+    animation-delay:1.8s;
+}
+
+.mini-love.four{
+    right:34px;
+    bottom:40px;
+    font-size:14px;
+    animation-delay:2.4s;
+}
+
+
+/* =====================================================
+   CIRCULAR LOGO FRAME
+===================================================== */
+
+.logo-frame{
+
+    position:relative;
+
+    width:150px;
+    height:150px;
+
+    padding:6px;
+
+    border-radius:50%;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.98),
+            rgba(255,255,255,.68)
+        );
+
+    border:
+        1px solid
+        rgba(255,255,255,.98);
+
+    box-shadow:
+        0 22px 55px
+        rgba(157,23,77,.13),
+
+        0 0 35px
+        rgba(236,72,153,.15),
+
+        0 0 70px
+        rgba(236,72,153,.08),
+
+        inset 0 0 0 1px
+        rgba(244,114,182,.08);
+
+    backdrop-filter:blur(15px);
+
+    -webkit-backdrop-filter:blur(15px);
+
+    z-index:5;
+
+    overflow:hidden;
+
+    animation:
+        logoFloat 4.5s ease-in-out infinite;
+}
+
+
+/* circular inner ring */
+
+.logo-frame::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:5px;
+
+    border-radius:50%;
+
+    border:
+        1px solid
+        rgba(236,72,153,.15);
+
+    box-shadow:
+        inset 0 0 25px
+        rgba(236,72,153,.08);
+
+    z-index:7;
+
+    pointer-events:none;
+}
+
+
+/* logo shine */
+
+.logo-frame::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:45px;
+    height:220px;
+
+    top:-40px;
+    left:-100px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,255,255,.9),
+            transparent
+        );
+
+    transform:rotate(35deg);
+
+    animation:
+        shine 3.8s ease-in-out
+        1.2s infinite;
+
+    z-index:8;
+
+    pointer-events:none;
+}
+
+
+.logo-frame img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    border-radius:50%;
+
+    background:#fff;
+}
+
+
+/* =====================================================
+   NAMES
+===================================================== */
+
+.name-line{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    opacity:0;
+
+    animation:
+        namesIn 1s
+        cubic-bezier(.16,1,.3,1)
+        .55s forwards;
+}
+
+
+.name{
+
+    font-size:
+        clamp(34px,10vw,52px);
+
+    font-weight:800;
+
+    line-height:1;
+
+    letter-spacing:-2px;
+
+    color:#6f183f;
+}
+
+
+.name.moriom{
+
+    background:
+        linear-gradient(
+            135deg,
+            #9d174d,
+            #ec4899
+        );
+
+    -webkit-background-clip:text;
+
+    background-clip:text;
+
+    color:transparent;
+}
+
+
+/* =====================================================
+   HEART BETWEEN NAMES
+===================================================== */
+
+.heart-between{
+
+    position:relative;
+
+    width:32px;
+    height:32px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:#ec4899;
+
+    font-size:22px;
+
+    animation:
+        heartbeat 1.7s ease-in-out infinite;
+}
+
+
+.heart-between::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:35px;
+    height:35px;
+
+    border-radius:50%;
+
+    background:
+        rgba(236,72,153,.08);
+
+    animation:
+        heartAura 1.7s ease-in-out infinite;
+}
+
+
+/* =====================================================
+   PERSONAL
+===================================================== */
+
+.personal{
+
+    margin-top:18px;
+
+    color:#906173;
+
+    font-size:12px;
+
+    letter-spacing:.7px;
+
+    line-height:1.9;
+
+    opacity:0;
+
+    animation:
+        reveal 1s ease .9s forwards;
+}
+
+
+.personal strong{
+
+    color:#be185d;
+
+    font-weight:600;
+}
+
+
+/* =====================================================
+   SCROLL
+===================================================== */
+
+.scroll{
+
+    position:absolute;
+
+    bottom:22px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:7px;
+
+    color:#b98a9b;
+
+    font-size:7px;
+
+    letter-spacing:2.5px;
+
+    opacity:0;
+
+    animation:
+        reveal 1s ease 1.3s forwards;
+}
+
+
+.scroll-line{
+
+    width:1px;
+
+    height:28px;
+
+    background:
+        linear-gradient(
+            #ec4899,
+            transparent
+        );
+}
+
+
+/* =====================================================
+   STORY
+===================================================== */
+
+.story{
+
+    padding:
+        35px 4px 15px;
+}
+
+
+.story-label{
+
+    text-align:center;
+
+    color:#ec4899;
+
+    font-size:8px;
+
+    letter-spacing:3px;
+
+    margin-bottom:16px;
+}
+
+
+.story-title{
+
+    text-align:center;
+
+    color:#6f183f;
+
+    font-size:25px;
+
+    line-height:1.4;
+
+    margin-bottom:18px;
+}
+
+
+.story-text{
+
+    text-align:center;
+
+    color:#80596a;
+
+    font-size:13px;
+
+    line-height:2;
+
+    max-width:420px;
+
+    margin:auto;
+}
+
+
+/* =====================================================
+   OPEN THIS
+===================================================== */
+
+.open-area{
+
+    margin-top:32px;
+
+    padding-bottom:25px;
+}
+
+
+.open-button{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:9px;
+
+    width:100%;
+
+    padding:17px;
+
+    border:0;
+
+    border-radius:18px;
+
+    color:#fff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ec4899,
+            #be185d
+        );
+
+    font-size:13px;
+
+    font-weight:700;
+
+    letter-spacing:.4px;
+
+    box-shadow:
+        0 15px 35px
+        rgba(190,24,93,.18);
+
+    cursor:pointer;
+
+    overflow:hidden;
+
+    transition:
+        transform .25s ease;
+}
+
+
+.open-button::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:70px;
+    height:150px;
+
+    top:-45px;
+    left:-90px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,255,255,.35),
+            transparent
+        );
+
+    transform:rotate(30deg);
+
+    animation:
+        buttonShine 3.5s infinite;
+}
+
+
+.open-button:active{
+    transform:scale(.97);
+}
+
+
+/* =====================================================
+   SECRET MESSAGE
+===================================================== */
+
+.secret{
+
+    display:grid;
+
+    grid-template-rows:0fr;
+
+    opacity:0;
+
+    margin-top:0;
+
+    transition:
+        grid-template-rows .75s
+        cubic-bezier(.2,.8,.2,1),
+        opacity .45s ease,
+        margin .5s ease;
+}
+
+
+.secret.show{
+
+    grid-template-rows:1fr;
+
+    opacity:1;
+
+    margin-top:14px;
+}
+
+
+.secret-inner{
+    overflow:hidden;
+}
+
+
+.secret-card{
+
+    padding:
+        28px 21px;
+
+    text-align:center;
+
+    border-radius:24px;
+
+    background:
+        rgba(255,255,255,.80);
+
+    border:
+        1px solid
+        rgba(244,114,182,.15);
+
+    box-shadow:
+        0 15px 40px
+        rgba(190,24,93,.07);
+}
+
+
+.secret-card .mini-heart{
+
+    font-size:24px;
+
+    margin-bottom:13px;
+
+    animation:
+        heartbeat 1.8s ease-in-out infinite;
+}
+
+
+.secret-card p{
+
+    color:#80596a;
+
+    font-size:12px;
+
+    line-height:2;
+}
+
+
+.secret-card strong{
+
+    display:block;
+
+    margin-top:16px;
+
+    color:#be185d;
+
+    font-size:14px;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer{
+
+    text-align:center;
+
+    color:#bc8b9c;
+
+    font-size:7px;
+
+    letter-spacing:2.5px;
+
+    padding:
+        5px 0 20px;
+}
+
+
+/* =====================================================
+   ANIMATIONS
+===================================================== */
+
+@keyframes reveal{
+
+    from{
+        opacity:0;
+        transform:translateY(12px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+@keyframes logoStageIn{
+
+    from{
+        opacity:0;
+
+        transform:
+            scale(.65)
+            translateY(25px)
+            rotate(-8deg);
+    }
+
+    to{
+        opacity:1;
+
+        transform:
+            scale(1)
+            translateY(0)
+            rotate(0);
+    }
+}
+
+
+@keyframes logoFloat{
+
+    0%,100%{
+        transform:
+            translateY(0);
+    }
+
+    50%{
+        transform:
+            translateY(-7px);
+    }
+}
+
+
+@keyframes logoAura{
+
+    0%,100%{
+        transform:scale(.82);
+        opacity:.45;
+    }
+
+    50%{
+        transform:scale(1.16);
+        opacity:1;
+    }
+}
+
+
+@keyframes outerPulse{
+
+    0%,100%{
+        transform:scale(.94);
+        opacity:.35;
+    }
+
+    50%{
+        transform:scale(1.08);
+        opacity:.9;
+    }
+}
+
+
+@keyframes orbitSpin{
+
+    from{
+        transform:rotate(-20deg);
+    }
+
+    to{
+        transform:rotate(340deg);
+    }
+}
+
+
+@keyframes orbitReverse{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(-360deg);
+    }
+}
+
+
+@keyframes ellipseOrbit{
+
+    from{
+        transform:
+            rotate(25deg)
+            rotate(0deg);
+    }
+
+    to{
+        transform:
+            rotate(25deg)
+            rotate(360deg);
+    }
+}
+
+
+@keyframes orbitDot{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(-360deg);
+    }
+}
+
+
+@keyframes orbitHeart{
+
+    0%,100%{
+        transform:
+            translateY(0)
+            scale(.8);
+
+        opacity:.45;
+    }
+
+    50%{
+        transform:
+            translateY(-7px)
+            scale(1.15);
+
+        opacity:1;
+    }
+}
+
+
+@keyframes sparkle{
+
+    0%,100%{
+
+        transform:
+            scale(.4)
+            rotate(0);
+
+        opacity:.2;
+    }
+
+    50%{
+
+        transform:
+            scale(1.4)
+            rotate(180deg);
+
+        opacity:1;
+    }
+}
+
+
+@keyframes miniLove{
+
+    0%,100%{
+
+        transform:
+            translateY(0)
+            scale(.75)
+            rotate(-8deg);
+
+        opacity:.35;
+    }
+
+    50%{
+
+        transform:
+            translateY(-8px)
+            scale(1.15)
+            rotate(8deg);
+
+        opacity:1;
+    }
+}
+
+
+@keyframes shine{
+
+    0%,25%{
+        left:-110px;
+    }
+
+    55%,100%{
+        left:190px;
+    }
+}
+
+
+@keyframes namesIn{
+
+    from{
+        opacity:0;
+
+        transform:
+            translateY(18px)
+            scale(.94);
+    }
+
+    to{
+        opacity:1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+@keyframes heartbeat{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    12%{
+        transform:scale(1.18);
+    }
+
+    24%{
+        transform:scale(1);
+    }
+
+    36%{
+        transform:scale(1.12);
+    }
+
+    48%{
+        transform:scale(1);
+    }
+}
+
+
+@keyframes heartAura{
+
+    0%,100%{
+        transform:scale(.8);
+        opacity:.4;
+    }
+
+    50%{
+        transform:scale(1.3);
+        opacity:.9;
+    }
+}
+
+
+@keyframes buttonShine{
+
+    0%,35%{
+        left:-100px;
+    }
+
+    65%,100%{
+        left:120%;
+    }
+}
+
+
+/* =====================================================
+   SMALL DEVICES
+===================================================== */
+
+@media(max-width:380px){
+
+    .logo-stage{
+        width:215px;
+        height:215px;
+    }
+
+    .logo-frame{
+        width:128px;
+        height:128px;
+    }
+
+    .orbit{
+        width:195px;
+        height:195px;
+    }
+
+    .orbit-two{
+        width:168px;
+        height:168px;
+    }
+
+    .orbit-three{
+        width:208px;
+        height:138px;
+    }
+
+    .name{
+        font-size:32px;
+    }
+
+    .heart-between{
+        font-size:19px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =================================================
+     FLOATING LOVE
+================================================= -->
+
+<div class="love-field">
+
+    <span class="love">♡</span>
+    <span class="love">♥</span>
+    <span class="love">♡</span>
+    <span class="love">♥</span>
+    <span class="love">♡</span>
+    <span class="love">♥</span>
+
+</div>
+
+
+<main class="page">
+
+
+<!-- =================================================
+     HERO
+================================================= -->
+
+<section class="hero">
+
+
+    <div class="eyebrow">
+        𝙰 𝙻𝙸𝚃𝚃𝙻𝙴 𝙿𝙰𝙶𝙴 𝙵𝙾𝚁 𝙼𝚈 𝚂𝙾𝙽𝙰 𝙿𝙰𝙺𝙷𝙸
+    </div>
+
+
+    <!-- =================================================
+         LOGO
+    ================================================= -->
+
+    <div class="logo-stage">
+
+
+        <div class="orbit"></div>
+
+        <div class="orbit-two"></div>
+
+        <div class="orbit-three"></div>
+
+
+        <div class="orbit-heart">
+            ♡
+        </div>
+
+
+        <span class="spark one"></span>
+        <span class="spark two"></span>
+        <span class="spark three"></span>
+        <span class="spark four"></span>
+
+
+        <span class="mini-love one">
+            ♡
+        </span>
+
+        <span class="mini-love two">
+            ♥
+        </span>
+
+        <span class="mini-love three">
+            ♡
+        </span>
+
+        <span class="mini-love four">
+            ♥
+        </span>
+
+
+        <div class="logo-frame">
+
+            <img
+                src="https://i.ibb.co.com/MknHWgrX/Picsart-26-08-12-20-08-16-193.png"
+                alt="Rifat Moriom Logo">
+
+        </div>
+
+
+    </div>
+
+
+    <!-- =================================================
+         NAMES
+    ================================================= -->
+
+    <div class="name-line">
+
+        <div class="name">
+            Rifat
+        </div>
+
+        <div class="heart-between">
+            ♥
+        </div>
+
+        <div class="name moriom">
+            Moriom
+        </div>
+
+    </div>
+
+
+    <p class="personal">
+
+        আমার
+        <strong>Sona Pakhi</strong> 🐦‍⬛
+
+        <br>
+
+        এই ছোট্ট জায়গাটা শুধু
+        <strong>তোমার জন্য</strong>।
+
+    </p>
+
+
+    <div class="scroll">
+
+        KEEP GOING
+
+        <div class="scroll-line"></div>
+
+    </div>
+
+
+</section>
+
+
+<!-- =================================================
+     STORY
+===================================================== -->
+
+<section class="story">
+
+
+    <div class="story-label">
+        𝙹𝚄𝚂𝚃 𝙵𝙾𝚁 𝚈𝙾𝚄
+    </div>
+
+
+    <h2 class="story-title">
+
+        তুমি আমার জীবনে আসলে,
+        আর আমার জীবনের সাধারণ মুহূর্তগুলোও
+        সুন্দর হয়ে গেলো। 💗
+
+    </h2>
+
+
+    <p class="story-text">
+
+        Moriom,
+
+        তোমার সাথে কথা বলা,
+        তোমার একটা ছোট্ট message,
+        কিংবা শুধু তোমার নামটা দেখাই—
+
+        আমার সারা দিন
+        মনটা ভালো করে দেওয়ার জন্য
+        এতটুকুই যথেষ্ট।
+
+        <br><br>
+
+        তাই Rifat-এর পক্ষ থেকে
+        তার Sona Pakhi- Moriom এর জন্য
+        এই ছোট্ট জায়গাটা। 🐦‍⬛❤️
+
+        <br><br>
+
+        খুব বড় কিছু না,
+        শুধু ছোট্ট একটা কথা—
+
+        <strong>
+            তুমি আমার কাছে অনেক special।
+        </strong>
+
+    </p>
+
+
+</section>
+
+
+<!-- =================================================
+     OPEN THIS
+===================================================== -->
+
+<section class="open-area">
+
+
+    <button
+        class="open-button"
+        onclick="toggleMessage()">
+
+        💌
+
+        <span id="buttonText">
+            Open This
+        </span>
+
+    </button>
+
+
+    <div
+        class="secret"
+        id="secretMessage">
+
+        <div class="secret-inner">
+
+            <div class="secret-card">
+
+                <div class="mini-heart">
+                    💗
+                </div>
+
+
+                <p>
+
+                    <strong>
+                        Dear Moriom,
+                    </strong>
+
+                    <br><br>
+
+                    জানো Sona Pakhi,
+
+                    এই page-টা বানানোর সময়
+                    Rifat-এর মাথায় শুধু একটা কথাই ছিল—
+
+                    <br>
+
+                    <strong>
+                        “Moriom এটা দেখলে
+                        একটু হাসবে তো?” ❤️
+                    </strong>
+
+                    <br><br>
+
+                    তোমাকে সবসময় perfect কিছু
+                    দেওয়ার ক্ষমতা হয়তো আমার নেই,
+
+                    কিন্তু তোমার জন্য
+                    ছোট ছোট কিছু সুন্দর
+                    মুহূর্ত তৈরি করার ইচ্ছাটা
+                    সবসময় থাকবে।
+
+                    <br><br>
+
+                    তুমি আমার
+                    <strong>
+                        Sona Pakhi,
+                        Koliza,
+                        Sweet Heart, Lokkhi Bou
+                    </strong>
+
+                    — আর সবচেয়ে বেশি,
+                    তুমি আমার কাছে
+                    <strong>
+                        খুবই special একজন মানুষ।
+                    </strong>
+
+                    <br><br>
+
+                    এই ছোট্ট page-টা
+                    শুধু একটা website না—
+
+                    <br>
+
+                    এটা Rifat-এর পক্ষ থেকে
+                    Moriom-এর জন্য
+                    একটা ছোট্ট ভালোবাসার জায়গা। 💗
+
+                </p>
+
+
+                <strong>
+                    Always My Sona Pakhi 🐦‍⬛❤️
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+<!-- =================================================
+     FOOTER
+===================================================== -->
+
+<div class="footer">
+
+    RIFAT ✦ MORIOM
+
+    <br><br>
+
+    MADE WITH LOVE FOR MY SONA PAKHI ❤️
+
+</div>
+
+
+</main>
+
+
+<script>
+
+function toggleMessage(){
+
+    const secret =
+        document.getElementById(
+            "secretMessage"
+        );
+
+    const buttonText =
+        document.getElementById(
+            "buttonText"
+        );
+
+
+    secret.classList.toggle("show");
+
+
+    if(secret.classList.contains("show")){
+
+        buttonText.textContent =
+            "Made Just For You 💗";
+
+    }else{
+
+        buttonText.textContent =
+            "Open This";
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>
